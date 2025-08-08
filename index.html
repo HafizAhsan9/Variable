@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Variable Declaration Types</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 40px 20px;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2b6777;
+      margin-bottom: 20px;
+      margin-top: 20px;
+    }
+
+    table {
+      width: 90%;
+      max-width: 1000px;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    thead {
+      background-color: #2b6777;
+      color: #ffffff;
+    }
+
+    th, td {
+      padding: 15px 20px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    tbody tr:hover {
+      background-color: #f2f9ff;
+    }
+
+    th {
+      font-size: 16px;
+    }
+
+    td {
+      font-size: 15px;
+    }
+
+    code {
+      background-color: #eaeaea;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+      color: #d63384;
+    }
+
+    caption {
+      caption-side: top;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #2b6777;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript Variables – Declaration Types</h1>
+
+  <table>
+    <caption>1. Based on Declaration Keyword</caption>
+    <thead>
+      <tr>
+        <th>Keyword</th>
+        <th>Scope</th>
+        <th>Re-declarable</th>
+        <th>Updatable</th>
+        <th>Hoisting Behavior</th>
+        <th>Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>var</code></td>
+        <td>Function Scope</td>
+        <td>Yes ✅</td>
+        <td>Yes ✅</td>
+        <td>Hoisted with <code>undefined</code></td>
+        <td>Use is discouraged in modern JavaScript</td>
+      </tr>
+      <tr>
+        <td><code>let</code></td>
+        <td>Block Scope</td>
+        <td>No ❌</td>
+        <td>Yes ✅</td>
+        <td>Hoisted (TDZ applies)</td>
+        <td>Recommended for mutable variables</td>
+      </tr>
+      <tr>
+        <td><code>const</code></td>
+        <td>Block Scope</td>
+        <td>No ❌</td>
+        <td>No ❌ (for primitives)</td>
+        <td>Hoisted (TDZ applies)</td>
+        <td>Must be initialized at declaration</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
